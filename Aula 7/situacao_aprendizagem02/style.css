@@ -1,0 +1,82 @@
+body {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+body {
+    background-color: white;
+    margin: 30px auto;
+    padding: 25px;
+    max-width: 900px;
+    border-radius: 5px;
+    background-color: #cdd9e4;
+}
+
+h3 {
+    color: #234b70;
+    margin-bottom: 15px;
+}
+
+.habilidades {
+    text-align: center;
+    padding: 30px 15px;
+  
+}
+
+.section-title {
+    color: #234b70;
+    margin-bottom: 25px;
+}
+
+.habilidades-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #234b70;
+}
+
+.habilidade {
+    background-color: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 5px;
+    background-color: #cdd9e4;
+}
+
+.habilidade h3 {
+    margin-bottom: 10px;
+}
+
+.projetos {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.projeto-card {
+    background-color: white;
+    padding: 15px;
+    max-width: 550px;
+    margin: auto;
+    border-radius: 5px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+#contato {
+    background-color: #234b70;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+#contato h2 {
+    margin-bottom: 15px;
+}
+
+#contato p {
+    margin: 8px;
+}
